@@ -1,5 +1,10 @@
 # Made Dipa
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.gif">
+  <img src="./assets/intro-light.gif" width="720" alt="Terminal animation: Made Dipa, full-stack web developer, working on a Laravel honesty canteen app and an ESP32 biometric attendance system">
+</picture>
+
 Full-stack web developer and Informatics Engineering student at Universitas Lampung. I build web applications and connect them to hardware such as ESP32 devices. I'm currently working on a Laravel app for an honesty canteen and a biometric attendance system, while learning more about real-time sockets and microservices.
 
 ## Tech Stack
